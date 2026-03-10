@@ -1,0 +1,72 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hello World：我的第一篇博客 - 我的个人博客</title>
+    <meta name="description" content="从零开始写个人博客：第一篇文章。" />
+    <link rel="stylesheet" href="../assets/style.css" />
+  </head>
+  <body>
+    <div class="wrap fadeIn">
+      <header class="topbar">
+        <a class="brand" href="../index.html">
+          <span class="mark" aria-hidden="true"></span>
+          <div>
+            <strong>我的个人博客</strong><br />
+            <span>写给未来的自己，也写给路过的人</span>
+          </div>
+        </a>
+        <nav class="nav" aria-label="导航">
+          <a href="../index.html">首页</a>
+          <a href="../about.html">关于</a>
+          <a href="./2026-03-10-hello-world.html">第一篇</a>
+        </nav>
+      </header>
+
+      <main class="card page">
+        <article class="prose">
+          <h1>Hello World：我的第一篇博客</h1>
+          <p class="meta">
+            <span class="tag">新手</span>
+            <span>2026-03-10</span>
+            <span>3 分钟阅读</span>
+          </p>
+
+          <p>
+            恭喜你，博客已经跑起来了。接下来我们做三件事：改成你的名字、写第一篇真正的文章、学会本地预览。
+          </p>
+
+          <h2>1. 把“你的名字”改成你的名字</h2>
+          <p>
+            打开 <code>index.html</code> / <code>about.html</code> / <code>posts/...</code>，搜索 “你的名字”，替换成你想展示的名字或昵称。
+          </p>
+
+          <h2>2. 写一篇属于你的文章</h2>
+          <p>
+            在 <code>posts/</code> 里复制本文件，命名为类似 <code>2026-03-11-my-second-post.html</code>，然后把标题和正文改成你的内容。
+          </p>
+
+          <h2>3. 把文章链接加回首页</h2>
+          <p>
+            打开 <code>index.html</code>，在“最近文章”的区域复制一段文章卡片，改链接和文字即可。
+          </p>
+
+          <h2>本地预览（推荐方式）</h2>
+          <p>
+            如果你装了 Python，可以在 PowerShell 运行：
+          </p>
+          <pre><code>cd C:\Users\86181\Documents\Playground\my-blog
+py -m http.server 5173</code></pre>
+          <p>然后用浏览器打开 <code>http://localhost:5173</code>。</p>
+        </article>
+      </main>
+
+      <footer class="footer">
+        <span>© <span data-year></span> 你的名字</span>
+      </footer>
+    </div>
+
+    <script src="../assets/main.js"></script>
+  </body>
+</html>

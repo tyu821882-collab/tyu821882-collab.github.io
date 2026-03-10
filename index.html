@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>我的个人博客</title>
+    <meta name="description" content="一个从零开始的个人博客（静态站点，无需构建）。" />
+    <link rel="stylesheet" href="./assets/style.css" />
+  </head>
+  <body>
+    <div class="wrap fadeIn">
+      <header class="topbar">
+        <a class="brand" href="./index.html">
+          <span class="mark" aria-hidden="true"></span>
+          <div>
+            <strong>我的个人博客</strong><br />
+            <span>写给未来的自己，也写给路过的人</span>
+          </div>
+        </a>
+        <nav class="nav" aria-label="导航">
+          <a href="./index.html">首页</a>
+          <a href="./about.html">关于</a>
+          <a href="./posts/2026-03-10-hello-world.html">第一篇</a>
+        </nav>
+      </header>
+
+      <main class="hero">
+        <section class="card heroMain">
+          <div class="kicker"><span class="dot" aria-hidden="true"></span> 无需安装依赖 | 直接开始写</div>
+          <h1>从今天起，认真记录。</h1>
+          <p class="lead">
+            这是一个最简单的个人博客雏形。你可以先把它当成“漂亮的笔记本”，之后再升级成可自动发布、支持 Markdown、可部署到 GitHub Pages 的版本。
+          </p>
+          <div class="ctaRow">
+            <a class="btn primary" href="./posts/2026-03-10-hello-world.html">去看示例文章</a>
+            <a class="btn" href="./about.html">先写自我介绍</a>
+            <a class="btn" href="./README.md"><code>README</code> 使用说明</a>
+          </div>
+        </section>
+
+        <aside class="card heroSide" aria-label="快速上手">
+          <div class="sideTitle">快速上手</div>
+          <div class="miniList">
+            <div class="miniItem">
+              <div class="miniIcon" aria-hidden="true">1</div>
+              <div>
+                <b>双击打开</b><br />
+                <span>直接打开 <code>index.html</code> 预览</span>
+              </div>
+            </div>
+            <div class="miniItem">
+              <div class="miniIcon" aria-hidden="true">2</div>
+              <div>
+                <b>复制一篇文章</b><br />
+                <span>在 <code>posts/</code> 里复制模板</span>
+              </div>
+            </div>
+            <div class="miniItem">
+              <div class="miniIcon" aria-hidden="true">3</div>
+              <div>
+                <b>把链接加回首页</b><br />
+                <span>修改首页文章列表</span>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </main>
+
+      <section class="card section" aria-label="文章列表">
+        <div class="sectionHeader">
+          <h2>最近文章</h2>
+          <p>从一篇开始，慢慢堆出你的世界观</p>
+        </div>
+
+        <div class="posts">
+          <a class="post" href="./posts/2026-03-10-hello-world.html">
+            <div class="meta">
+              <span class="tag">新手</span>
+              <span>2026-03-10</span>
+              <span>3 分钟阅读</span>
+            </div>
+            <h3>Hello World：我的第一篇博客</h3>
+            <p>介绍这个博客怎么用，以及你下一步要做什么。</p>
+          </a>
+
+          <a class="post" href="./about.html">
+            <div class="meta">
+              <span class="tag">页面</span>
+              <span>随时更新</span>
+            </div>
+            <h3>关于我</h3>
+            <p>一段真诚的自我介绍，会让你的博客更像“人”。</p>
+          </a>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <span>© <span data-year></span> 你的名字</span> · <span>Built with plain HTML/CSS</span>
+      </footer>
+    </div>
+
+    <script src="./assets/main.js"></script>
+  </body>
+</html>
